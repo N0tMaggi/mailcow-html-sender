@@ -1,0 +1,1 @@
+"""Mailcow HTML sender package."""
