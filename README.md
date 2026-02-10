@@ -92,6 +92,5 @@ MAILCOW_API_VERIFY=true
 - `.github/workflows/ci.yml` pip‑audit workflow
 
 ## Security Notes
-- Never commit `.env` or secrets
 - Use strong SMTP passwords
 - Keep dependencies up to date and run `pip-audit`
